@@ -1,0 +1,8 @@
+streamlit
+feedparser
+google-generativeai
+python-dotenv
+apscheduler
+newspaper3k
+requests
+beautifulsoup4
